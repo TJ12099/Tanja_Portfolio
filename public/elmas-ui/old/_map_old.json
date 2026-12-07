@@ -1,0 +1,27 @@
+{
+  "scrollHeight": 1890,
+  "sections": [
+    {
+      "id": "",
+      "cls": "top-slider",
+      "top": 90,
+      "height": 800,
+      "text": ""
+    },
+    {
+      "id": "",
+      "cls": "content-block",
+      "top": 890,
+      "height": 500,
+      "text": "HISTORY OF ELMA'S\nAfter 32 years.\nElma Read established a BJ"
+    },
+    {
+      "id": "",
+      "cls": "parra-block",
+      "top": 1390,
+      "height": 500,
+      "text": ""
+    }
+  ],
+  "title": "Welcome"
+}
