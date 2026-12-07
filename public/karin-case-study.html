@@ -946,7 +946,7 @@
       transform: translateY(36px);
     }
 
-    @media (max-width: 760px) {
+    @media (max-width: 1100px) {
       .reveal-left,
       .reveal-right {
         transform: translateY(28px);
@@ -960,7 +960,7 @@
       border-radius: 9999px;
     }
 
-    @media (max-width: 760px) {
+    @media (max-width: 1100px) {
       .nexus-nav-shell,
       .nexus-nav-shell.is-open {
         border-radius: 1.15rem;
@@ -1040,14 +1040,9 @@
       align-items: center;
     }
 
-    @media (max-width: 900px) {
-      .nexus-nav-links {
-        gap: 0.65rem;
-        font-size: 0.82rem;
-      }
-    }
+    
 
-    @media (max-width: 760px) {
+    @media (max-width: 1100px) {
       .nexus-nav {
         padding-inline: max(0px, calc((100% - min(980px, calc(100% - 56px))) / 2));
       }
@@ -1603,7 +1598,7 @@
       </div>
 
       <!-- 2. Staggered, Expressive Sans-Serif Typography & Component Traits Flow -->
-      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 px-1 sm:px-4">
+      <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 px-1 sm:px-4">
         <!-- Staggered Typography Specimens -->
         <div class="flex flex-wrap sm:flex-nowrap items-center gap-6 sm:gap-8">
           <div class="playful-tilt-left flex items-center gap-3.5">
@@ -2445,7 +2440,7 @@
         if (e.key === 'Escape') setOpen(false);
       });
       window.addEventListener('resize', () => {
-        if (window.matchMedia('(min-width: 761px)').matches) setOpen(false);
+        if (window.matchMedia('(min-width: 1101px)').matches) setOpen(false);
       });
     })();
 
